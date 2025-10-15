@@ -79,7 +79,7 @@ function showError(message) {
 
 // Send newsletter generation request to webhook
 async function simulateNewsletterGeneration(topic, audience, email) {
-    const webhookUrl = 'https://toobasparkai.app.n8n.cloud/webhook-test/1211928c-f99d-4a6c-bb1f-17a923f865ec';
+    const webhookUrl = 'https://toobasparkai.app.n8n.cloud/webhook/1211928c-f99d-4a6c-bb1f-17a923f865ec';
     
     const response = await fetch(webhookUrl, {
         method: 'POST',
