@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="logo.png" alt="Newsletter Logo" class="logo">
+            <h1>Newsletter Generator</h1>
+            <p class="subtitle">Create engaging newsletters with AI-powered content generation</p>
+        </div>
+
+        <div class="card">
+            <form id="newsletterForm" class="newsletter-form">
+                <div class="form-group">
+                    <label for="topic">Newsletter Topic</label>
+                    <textarea 
+                        id="topic" 
+                        name="topic" 
+                        rows="5" 
+                        placeholder="Enter the topic or prompt for your newsletter... (e.g., Latest trends in AI technology, Monthly company updates, etc.)"
+                        required
+                    ></textarea>
+                    <span class="helper-text">Describe what you want your newsletter to be about</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="audience">Target Audience</label>
+                    <input 
+                        type="text" 
+                        id="audience" 
+                        name="audience" 
+                        placeholder="Enter your target audience (e.g., Tech professionals, Small business owners, Students, etc.)"
+                        required
+                    >
+                    <span class="helper-text">Who is this newsletter for?</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email Address</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="your.email@example.com"
+                        required
+                    >
+                    <span class="helper-text">We'll send the generated newsletter to this address</span>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">Generate Newsletter</span>
+                    <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </form>
+
+            <div id="successMessage" class="success-message hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <div>
+                    <h3>Newsletter Generation Started!</h3>
+                    <p>Your newsletter is being created and will be sent to <span id="emailDisplay"></span></p>
+                </div>
+            </div>
+
+            <div id="errorMessage" class="error-message hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <div>
+                    <h3>Oops! Something went wrong</h3>
+                    <p id="errorText">Please try again.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-item">
+                <div class="feature-icon">✨</div>
+                <h3>AI-Powered</h3>
+                <p>Generate high-quality content using advanced AI</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast & Easy</h3>
+                <p>Create newsletters in seconds with simple prompts</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">📧</div>
+                <h3>Direct Delivery</h3>
+                <p>Receive your newsletter straight to your inbox</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
